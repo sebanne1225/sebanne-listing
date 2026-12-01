@@ -16,6 +16,7 @@ package 本体の repository とは別管理で、GitHub Pages に公開され�
 - `sebanne1225/afk-manager`
 - `sebanne1225/passive-filter`
 - `sebanne1225/grip-fit`
+- `sebanne1225/exparam-manager`
 
 今後 package を追加した場合も、この repository の listing からまとめて参照できるようにします。
 
